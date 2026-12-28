@@ -1,0 +1,17 @@
+{
+ "name": "semib_catgan",
+ "group": "B8",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the reference",
+ "metric": "test top-1 (36 classes, R18 features)",
+ "value": 0.6637,
+ "chance": 0.7026,
+ "first10_loss": -1.05084,
+ "last10_loss": -2.8449,
+ "gpu_h": 0.005,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-29 07:31",
+ "notes": "CatGAN (Springenberg 2016) on R18 features: the discriminator is a 36-way classifier; D maximises the marginal class entropy and minimises the conditional entropy on real crops, maximises the conditional entropy on generated features (+ CE on the labelled); G (MLP, noise 64) does the opposite on its samples; 2671 labelled / 26716 crops (R18 features, PCA 50), 4000 steps; seed 777"
+}
